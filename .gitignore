@@ -1,0 +1,14 @@
+# Android Studio
+.gradle/
+build/
+captures/
+.idea/
+local.properties
+*.iml
+
+# Keystore files
+*.jks
+*.keystore
+
+# Other
+/gradle/wrapper/gradle-wrapper.jar
